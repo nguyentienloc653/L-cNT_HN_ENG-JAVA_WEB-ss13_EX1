@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<table>
+    <thead>
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Thinking</th>
+    </tr>
+    </thead>
+  <tbody>
+  <tr th:each="p: ${persons}">
+    <th th:text="${p.id}">ID</th>
+    <th th:text="${p.fullName}">Name</th>
+    <th th:text="${p.isThinking}">IsThinking</th>
+  </tr>
+  </tbody>
+</table>
+</body>
+</html>
